@@ -40,6 +40,9 @@ jobs:
       - name: Install APM CLI
         run: pip install apm-cli
 
+      - name: Install dependencies
+        run: apm install
+
       - name: Validate compilation
         run: apm compile --validate
 

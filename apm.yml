@@ -2,6 +2,7 @@ name: agent-library
 version: 0.1.0
 description: Centralized library of AI agent instructions, skills, and tool definitions for copilot, gemini, opencode, and compatible targets.
 author: dbensmith
+license: MIT
 dependencies:
   apm:
     - github/awesome-copilot/skills/git-commit
