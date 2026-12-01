@@ -1,0 +1,22 @@
+{
+  "worktree": {
+    "setup": ["bash scripts/prune-branches.sh || true"],
+    "teardown": ["bash scripts/prune-branches.sh || true"]
+  },
+  "scripts": {
+    "prune-branches": {
+      "command": "bash scripts/prune-branches.sh"
+    },
+    "prune-branches-dry-run": {
+      "command": "bash scripts/prune-branches.sh --dry-run"
+    }
+  },
+  "metadataGeneration": {
+    "branchName": {
+      "instructions": "Conventional Branch format <type>/<short-kebab-desc>; types: feat, fix, docs, chore, refactor, test, ci."
+    },
+    "commitMessage": {
+      "instructions": "Conventional Commits with a lowercase scope, e.g. feat(paseo): summary in imperative mood."
+    }
+  }
+}
