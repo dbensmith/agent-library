@@ -16,13 +16,13 @@ Then run `apm install`. APM deploys primitives to your configured targets (Copil
 
 ### Install Specific Skills
 
-Use virtual subdirectory references to install individual skills without the full package:
+Use subdirectory references to install individual skills without the full package:
 
 ```yaml
 dependencies:
   apm:
-    - dbensmith/agent-library/skills/git-commit
-    - dbensmith/agent-library/skills/home-assistant-env
+    - dbensmith/agent-library/.apm/skills/technical-prose
+    - dbensmith/agent-library/.apm/skills/home-assistant-env
 ```
 
 ### Pin a Version
