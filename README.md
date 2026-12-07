@@ -83,6 +83,7 @@ When Paseo creates a worktree, it prunes merged branches and calls `scripts/pase
 - `.agents/`, `.claude/`, `.opencode/` — Deployed runtime config (created by `apm install`)
 - `build/` — Packed bundle (created by `apm pack`)
 - `apm_modules/` — Installed dependencies
+- `.apm-local/` — APM installation state (created by `apm install`)
 
 ## License
 
