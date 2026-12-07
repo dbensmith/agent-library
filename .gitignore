@@ -8,6 +8,10 @@ node_modules/
 .DS_Store
 Thumbs.db
 
+# mise local overrides
+mise.local.toml
+.mise.local.toml
+
 # Agents
 .agents/
 .claude/
