@@ -1,0 +1,24 @@
+# Development environment for this APM package.
+# APM is pinned to the version that wrote apm.lock.yaml.
+
+[tools]
+apm = "0.39.3"
+
+[tasks.setup]
+description = "Install pinned tools, APM dependencies, and harness outputs"
+alias = "install"
+run = [
+  "mise install",
+  "apm install",
+]
+
+[tasks.teardown]
+description = "Remove generated agent harness outputs"
+run = "rm -rf .agents .claude .gemini .opencode apm_modules build .apm-local"
+
+[tasks.check]
+description = "Audit the package and validate compile output without writing files"
+run = [
+  "apm audit --ci",
+  "apm compile --validate",
+]

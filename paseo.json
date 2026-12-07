@@ -1,9 +1,15 @@
 {
   "worktree": {
-    "setup": ["bash scripts/prune-branches.sh || true"],
-    "teardown": ["bash scripts/prune-branches.sh || true"]
+    "setup": "$PASEO_WORKTREE_PATH/scripts/paseo-worktree-setup.sh",
+    "teardown": "$PASEO_WORKTREE_PATH/scripts/paseo-worktree-teardown.sh"
   },
   "scripts": {
+    "setup": {
+      "command": "mise run setup"
+    },
+    "check": {
+      "command": "mise run check"
+    },
     "prune-branches": {
       "command": "bash scripts/prune-branches.sh"
     },
