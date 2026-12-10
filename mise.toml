@@ -2,7 +2,7 @@
 # APM is pinned to the version that wrote apm.lock.yaml.
 
 [tools]
-apm = "0.39.3"
+apm = "0.40.1"
 
 [tasks.setup]
 description = "Install pinned tools, APM dependencies, and harness outputs"
