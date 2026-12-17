@@ -1,5 +1,5 @@
 lockfile_version: '4'
-generated_at: '2026-12-01T23:46:18.326746+00:00'
+generated_at: '2026-12-17T02:51:58.894383+00:00'
 apm_version: 0.39.3
 manifest_targets:
 - antigravity
@@ -420,7 +420,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:eb4758f3183ab6a481e1c1c2b21d9fd673c782de31bf3cdca409b1ea7e79a9c1
+  content_hash: sha256:08b799239c27b6f36660ed8452850f06f09630dda9f6b6cdebe67c66162004f4
 - kind: project-relative
   target: claude
   value: .claude/rules/technical-prose-docs.md
@@ -726,7 +726,7 @@ deployments:
   owners:
   - .
   active_owner: .
-  content_hash: sha256:eb4758f3183ab6a481e1c1c2b21d9fd673c782de31bf3cdca409b1ea7e79a9c1
+  content_hash: sha256:08b799239c27b6f36660ed8452850f06f09630dda9f6b6cdebe67c66162004f4
 local_deployed_files:
 - .agents/rules/technical-prose-docs.md
 - .agents/rules/technical-prose-specs.md
@@ -782,7 +782,7 @@ local_deployed_file_hashes:
   .agents/skills/technical-prose/references/asd-ste100-issue9.md: sha256:c2d5590fd8db639ee3393ec724e8a86a789896812e99390414ccdd33bdc12f2c
   .agents/skills/technical-prose/references/bcp14-rfc7322.md: sha256:a4928300aa1f43413373bfcc5e1d572e3322f88d90575c4b325a866c6431fa81
   .agents/skills/technical-prose/references/lint-checklist.md: sha256:75a525394212bf5d215a20d889282c7cce6c1c4c6a1a61ef45bd8770e012d053
-  .claude/agents/marketplace-listings.md: sha256:eb4758f3183ab6a481e1c1c2b21d9fd673c782de31bf3cdca409b1ea7e79a9c1
+  .claude/agents/marketplace-listings.md: sha256:08b799239c27b6f36660ed8452850f06f09630dda9f6b6cdebe67c66162004f4
   .claude/rules/technical-prose-docs.md: sha256:0451aeabe42f7366d2d3ad24f27054f86758d9ae968de06a8d0d5d705d5094ae
   .claude/rules/technical-prose-specs.md: sha256:0ec66d37af62dcb4898a197dce5ee961eae9cb4e19e5b820e5e3714f9fe3a776
   .claude/skills/gh-github-workflow/SKILL.md: sha256:18bf7a98a51df8cc2810c8767382bed77c1a4db3cd9151660e224ba71cf54a17
@@ -796,4 +796,4 @@ local_deployed_file_hashes:
   .claude/skills/technical-prose/references/asd-ste100-issue9.md: sha256:c2d5590fd8db639ee3393ec724e8a86a789896812e99390414ccdd33bdc12f2c
   .claude/skills/technical-prose/references/bcp14-rfc7322.md: sha256:a4928300aa1f43413373bfcc5e1d572e3322f88d90575c4b325a866c6431fa81
   .claude/skills/technical-prose/references/lint-checklist.md: sha256:75a525394212bf5d215a20d889282c7cce6c1c4c6a1a61ef45bd8770e012d053
-  .opencode/agents/marketplace-listings.md: sha256:eb4758f3183ab6a481e1c1c2b21d9fd673c782de31bf3cdca409b1ea7e79a9c1
+  .opencode/agents/marketplace-listings.md: sha256:08b799239c27b6f36660ed8452850f06f09630dda9f6b6cdebe67c66162004f4
