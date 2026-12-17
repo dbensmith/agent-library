@@ -1,6 +1,7 @@
 ---
 name: marketplace-listings
 description: Drafts Facebook Marketplace listings (with price/firm/OBO checks, OneDrive photo subfolders, and custom style guidelines) and automates posting via browser injection.
+mode: subagent
 ---
 
 # Facebook Marketplace Listing Agent
